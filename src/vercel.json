@@ -1,1 +1,10 @@
-{"outputDirectory":"public","rewrites":[{"source":"/","destination":"/index.html"}]}
+{
+  "buildCommand": "tar -xzf site-source.tar.gz && mkdir -p public && cp src/index.html public/index.html && cp admin.html public/admin.html && cp robots.txt public/robots.txt",
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/index.html"
+    }
+  ]
+}
